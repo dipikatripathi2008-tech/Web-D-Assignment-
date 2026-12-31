@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Assignment 16 - Select, Textarea and Buttons</title>
+<style>
+body{font-family:Arial; padding:20px;}
+.box{border:1px solid gray; padding:25px; max-width:700px;}
+label, p{font-size:14px; margin:12px 0;}
+textarea{padding:5px;}
+button{padding:4px 8px; margin-right:5px; margin-top:10px;}
+</style>
+</head>
+<body>
+
+<h3 style="color:darkblue;">Assignment 16: Select, Textarea and Buttons</h3>
+<p><b>Aim:</b> To add a dropdown, a multi-line text box and different button types.</p>
+<p><b>Output</b></p>
+
+<div class="box">
+ <form>
+ <p>
+ <label for="course">Course:</label>
+ <select id="course">
+ <option>ECE</option>
+ <option>CSE</option>
+ <option>EEE</option>
+ <option>ME</option>
+ </select>
+ </p>
+
+ <p>
+ <label for="feedback">Feedback:</label><br>
+ <textarea id="feedback" rows="4" cols="40" placeholder="Write here..."></textarea>
+ </p>
+
+ <p>
+ <button type="submit">Submit</button>
+ <button type="reset">Reset</button>
+ <button type="button">Click Me</button>
+ </p>
+ </form>
+</div>
+
+</body>
+</html>

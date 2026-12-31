@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Assignment 13 - Timetable</title>
+<style>
+body{font-family:Arial; padding:20px;}
+.box{border:1px solid gray; padding:30px; max-width:700px;}
+table{border-collapse:collapse;}
+th,td{border:1px solid black; padding:6px 10px; text-align:center;}
+caption{font-weight:bold; margin-bottom:2px;}
+</style>
+</head>
+<body>
+
+<h3 style="color:darkblue;">Assignment 13: Rowspan and Colspan (Timetable)</h3>
+<p><b>Aim:</b> To build a class timetable using merged rows and columns.</p>
+<p><b>Output</b></p>
+
+<div class="box">
+<table>
+ <caption>Weekly Timetable</caption>
+ <tr>
+ <th>Day</th>
+ <th>9-10</th>
+ <th>10-11</th>
+ <th>11-12</th>
+ </tr>
+ <tr>
+ <td>Mon</td>
+ <td>Maths</td>
+ <td>HTML</td>
+ <td rowspan="2">Web Lab</td>
+ </tr>
+ <tr>
+ <td>Tue</td>
+ <td>DBMS</td>
+ <td>OS</td>
+ </tr>
+ <tr>
+ <td>Wed</td>
+ <td colspan="3">Seminar</td>
+ </tr>
+</table>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Assignment 11 - Accessibility</title>
+<style>
+body{font-family:Times New Roman; padding:20px;}
+.box{border:1px solid gray; padding:20px; max-width:600px;}
+a{color:blue; font-size:14px; margin-right:5px;}
+</style>
+</head>
+<body>
+
+<h3 style="color:darkblue; font-family:Arial;">Assignment 11: Accessibility</h3>
+<p><b>Aim:</b> To make a page accessible using language, alt text, ARIA labels, a skip link and a proper heading.</p>
+<p><b>Output</b></p>
+
+<div class="box">
+ <!-- 1. Skip Link -->
+ <a href="#main">Skip to main content</a>
+ <br>
+ <nav>
+ <a href="#">Home</a>
+ <a href="#">Help</a>
+ </nav>
+
+ <!-- 2. Proper Heading -->
+ <main id="main">
+ <h1>Accessible Page</h1>
+
+ <!-- 3. Image with alt text -->
+ <img src="https://via.placeholder.com/200x20" alt="College Banner Logo" width="200">
+ <button aria-label="Close Banner">X</button>
+
+ <br><br>
+
+ <!-- 4. ARIA label and Search -->
+ <label for="search">Search:</label>
+ <input type="text" id="search" aria-label="Search website content">
+ </main>
+</div>
+
+</body>
+</html>
